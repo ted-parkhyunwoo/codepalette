@@ -21,3 +21,5 @@ build/
 bin/
 local.properties
 
+# 삼성 헬스 SDK 등 받아서 쓰는 라이브러리는 올리지 않는다
+*.aar

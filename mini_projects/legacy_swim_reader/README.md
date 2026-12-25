@@ -2,9 +2,14 @@
 
 `Samsung Health SDK for Android` 1.5.1 기반의 독립 테스트 앱입니다. 기존 `swim_lane` 프로젝트와 무관합니다.
 
-## 포함 SDK
+## 필요한 SDK (저장소에 없음)
 
-업로드된 `samsung-health-sdk-for-android-20241205.zip`의 `data-1.5.1/libs/samsung-health-data-1.5.1.aar`를 `app/libs/`에 포함했습니다. `HealthConstants.Exercise` 및 `HealthDataStore`가 포함된 구형 API입니다.
+삼성의 SDK 파일은 이 저장소에 넣지 않습니다. 빌드하기 전에 직접 받아 넣어야 합니다.
+
+1. [삼성 개발자 사이트](https://developer.samsung.com/health/android/overview.html)에서 `Samsung Health SDK for Android` 1.5.1을 받습니다. (`samsung-health-sdk-for-android-20241205.zip`)
+2. 압축을 풀어 `data-1.5.1/libs/samsung-health-data-1.5.1.aar`를 `app/libs/`에 넣습니다.
+
+`HealthConstants.Exercise` 및 `HealthDataStore`가 포함된 구형 API입니다.
 
 ## 실행
 
